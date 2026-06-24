@@ -1,0 +1,13 @@
+from fastapi import APIRouter
+from app.api.v1.routes import auth, users, products, categories, cart, orders, payments, admin
+
+api_router = APIRouter()
+
+api_router.include_router(auth.router, prefix="/auth", tags=["Autenticación"])
+api_router.include_router(users.router, prefix="/users", tags=["Usuarios"])
+api_router.include_router(products.router, prefix="/products", tags=["Productos"])
+api_router.include_router(categories.router, prefix="/categories", tags=["Categorías"])
+api_router.include_router(cart.router, prefix="/cart", tags=["Carrito"])
+api_router.include_router(orders.router, prefix="/orders", tags=["Pedidos"])
+api_router.include_router(payments.router, prefix="/payments", tags=["Pagos"])
+api_router.include_router(admin.router, prefix="/admin", tags=["Administración"])
