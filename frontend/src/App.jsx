@@ -38,7 +38,7 @@ export default function App() {
         <Route path="cuenta/login" element={<Login />} />
         <Route path="cuenta/registro" element={<Register />} />
         <Route path="cuenta" element={<ProtectedRoute><Account /></ProtectedRoute>} />
-        <Route path="checkout" element={<ProtectedRoute><Checkout /></ProtectedRoute>} />
+        <Route path="checkout" element={<Checkout />} />
       </Route>
 
       <Route path="admin" element={<AdminRoute><AdminLayout /></AdminRoute>}>
